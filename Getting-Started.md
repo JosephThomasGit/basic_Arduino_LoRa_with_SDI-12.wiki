@@ -1,4 +1,4 @@
-# Editing Combining SDI 12 and LoRa to transmit data from a soil moisture sensor.
+# Combining SDI 12 and LoRa to transmit data from a soil moisture sensor.
 ## The topic:
 For a project I recently worked on I was asked to connect several Decagon (now METER) 5TM soil moisture sensors to cloud to replace the original EM50 data loggers. The original loggers required that a technician visit the field site bi-annually to retrieve data from the onboard SD card, something that the client hoped would be streamlined with a new internet connected data logger. 
 
